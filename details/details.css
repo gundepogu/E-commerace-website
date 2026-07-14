@@ -1,0 +1,60 @@
+img{
+    height: 500px;
+    width:450px;
+}
+.box1{
+    height: 400px;
+    width: 450px;
+    /* box-shadow: 0 0px 10px black; */
+    position: absolute;
+    left: 450px;
+    bottom: 450px;
+}
+.box2{
+    height: 400px;
+    width: 900px;
+    border: none;
+}
+
+#btn1{
+    background-color: rgb(228, 23, 23);
+    color: aliceblue;
+    width: 100px;
+    height: 40px;
+    border: none;
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+#btn2{
+    background-color: rgb(159, 36, 254);
+    color: aliceblue;
+    width: 100px;
+    height: 40px;
+    border: none;
+    font-weight: 700;
+    border-radius: 10px;
+}
+button:hover{
+    cursor: pointer;
+    transform: translateY(-1px);
+    transition: 0.2s ease;
+}
+
+.review{
+    background: #f7f7f7;
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin: 10px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.06);
+}
+
+#productDetails{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+.box2 h2{
+    margin-top: 0;
+}
+

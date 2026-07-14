@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(95, 95, 199);
+        }
+        main{
+            height: 330px;
+            width: 400px;
+            border: 1px solid ;
+            margin:150px auto;
+            text-indent: 20px;
+            box-shadow: 0 0px 10px ;
+            background-color: wheat;
+        }
+        label{
+            margin-left: 20px;
+        }
+        input{
+            height: 30px;
+            width: 330px;
+            margin-left: 20px;
+        }
+        button{
+            height: 40px;
+            width: 330px;
+            background-color: royalblue;
+            color: aliceblue;
+            border: none;
+            margin-left: 30px;
+            font-weight: 800;
+        }
+        button:hover{
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <form action="" id="formcontainer">
+        <h2>Login Here!!</h2><br>
+        
+        <label for="mail">Email Address</label><br>
+        <input type="email" name="mail" id="email" required><br><br>
+
+        <label for="password">Password</label><br>
+        <input type="password" name="password" id="password" required><br><br>
+
+        <button type="submit">Login</button>
+        <p>Don't not have account?<a href="./registeration.html">Register</a></p>
+        </form> 
+
+    </main>
+</body>
+<script src="./login.js"></script>
+</html>
